@@ -7,4 +7,4 @@ and add images
 - [[style QWidgets with Blender stylesheet]] #TODO 👷
 - [[keep QtWidgets in foreground]] #TODO 👷
 - [[close dialogue in foreground]] #TODO 👷
-- [[prevent open same widget twice]] #TODO 👷
+- [[prevent open same widget twice]]
