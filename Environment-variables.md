@@ -12,6 +12,7 @@ The env variables are mostly used as feature toggles, letting you turn off certa
 |BQT_MANAGE_FOREGROUND|defaults to `1`, if `0`, widgets registered with `bqt.add(my_widget)` won't stay in the foreground when using Blender.|
 |BQT_AUTO_ADD|defaults to `1`, if `0` top level widgets won't automatically be added to bqt.|
 |BQT_UNIQUE_OBJECTNAME|defaults to `1`, 1 or 0, automatically delete widgets with same objectName, preventing you from opening multiple versions of the same widget window. Great if you want to ensure that clicking "my window" activates "mywindow" if already open, instead of making a new one|
+|BQT_DOCKABLE_WRAP|if set to `0`, disable wrapping of widgets in a dockable widget|  
 
 ### Legacy
 Outdated env vars go here, currently no outdated env vars
