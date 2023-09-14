@@ -21,7 +21,11 @@ Outdated env vars go here, currently no outdated env vars
 ### How to edit env variables?
 It's quite a common thing, a google search for `set environment variable` should help you.
 - a [tutorial](https://www.howtogeek.com/787217/how-to-edit-environment-variables-on-windows-10-or-11/) for windows users with images
-
+- dynamically in python
+```python
+import os
+os.environ['BQT_DISABLE_WRAP'] = '1'
+```
 ### Restart after edit env vars.
 Don't forget to click the OK button on Windows. (I've done it 😅)
 
