@@ -4,11 +4,9 @@ If you just want to install bqt, check out
 ---
 # Setup
 
-When you clone your repo, bqt won't show up in Blender.
-To do so, you can either manually copy your modules to Blender's modules path, or copy the add-on code to Blender's addons path.
-
-But to do so every time you make an update is a waste of your time.
-A better workflow is to either:
+After cloning the bqt repo, the bqt addon won't yet show up in Blender.  
+To use bqt, copy the bqt module to Blender's modules path, or copy the add-on code to Blender's addons path.  
+To avoid needing to do this every time you make a code update, you can:
 - [symlink](#sym-link)
 - [editable package install](#editable-package-install)
 - [VS-Code Blender extension](#VS-Code-Blender-extension)
