@@ -1,3 +1,4 @@
+## User install notes
 - Download the [Blender PIP](https://github.com/hannesdelbeke/blender_pip) addon (download [ZIP](https://github.com/hannesdelbeke/blender_pip/archive/refs/heads/master.zip)) (don't unzip, mac might automatically unzip)
 - install the Blender PIP addon in Blender, (official [installing add-ons](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#installing-add-ons) docs)
     - Open the Blender `preferences` window
@@ -8,7 +9,8 @@
 - restart Blender.
 
 ---
-## Dev notes:
+
+## Dev notes
 - `PyObjC` installs `Appkit` correctly, don't install `Appkit` directly!
 
 TODO
