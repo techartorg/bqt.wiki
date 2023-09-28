@@ -6,3 +6,12 @@
     - `Refresh` add-ons, and search in the addon tab for `Development: Python Module Manager`
 - Use it to install the PyPI module `iterm2` and `PyObjC` in your Blender Python environment.
 - restart Blender.
+
+---
+## Dev notes:
+- `PyObjC` installs `Appkit` correctly, don't install `Appkit` directly!
+
+TODO
+- double check `iterm2` is still needed
+- automate dependencies on `bqt` pip install
+
